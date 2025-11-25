@@ -1,0 +1,20 @@
+[
+    {
+        "id": "variables",
+        "title": "Variables",
+        "summary": "## What are Variables?\n\n**Variables** are like **containers** that store values. You can put data into a variable, give it a name, and then use that name to refer to the data later in your program.\n\n## Why use them?\n\nThey are fundamental to programming because they allow code to be:\n- **Flexible**: Change the value in one place.\n- **Reusable**: Use the same name multiple times.",
+        "sample_question": "What is a variable and why is it useful?"
+    },
+    {
+        "id": "loops",
+        "title": "Loops",
+        "summary": "## What are Loops?\n\n**Loops** allow you to repeat a block of code multiple times without writing it out over and over.\n\n## Types of Loops\n\n- **For Loops**: Run a specific number of times.\n- **While Loops**: Run as long as a condition is **true**.",
+        "sample_question": "Explain the difference between a for loop and a while loop."
+    },
+    {
+        "id": "functions",
+        "title": "Functions",
+        "summary": "## What are Functions?\n\n**Functions** are reusable blocks of code that perform a specific task. You define them once and can **'call'** them whenever you need that task done.\n\n## Benefits\n\n- **Organization**: Keeps code tidy.\n- **Readability**: Makes code easier to understand.\n- **DRY Principle**: Don't Repeat Yourself.",
+        "sample_question": "Why do we use functions in programming?"
+    }
+]
